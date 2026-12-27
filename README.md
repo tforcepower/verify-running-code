@@ -1,4 +1,4 @@
-# same-code-check
+# verify-running-code
 
 The tests were green. Is that the code that is running now? Three checks that compare the bytes and not the promises.
 
